@@ -1,0 +1,96 @@
+{
+  "portfolio": {
+    "total_rev_m": 1710.0,
+    "rev_by_action_m": {
+      "Defend": 1153,
+      "Refresh": 185,
+      "Grow": 22,
+      "Transition": 210,
+      "Exit": 140
+    },
+    "share_by_action": {
+      "Defend": 0.674,
+      "Refresh": 0.108,
+      "Grow": 0.013,
+      "Transition": 0.123,
+      "Exit": 0.082
+    }
+  },
+  "actions": {
+    "Defend": 7,
+    "Transition": 2,
+    "Refresh": 1,
+    "Exit": 1,
+    "Grow": 1
+  },
+  "pricing": [
+    {
+      "tier": "Good",
+      "current_price": 9800,
+      "recommended_price": 10310,
+      "elasticity_at_current": -3.03,
+      "current_gp_m": 5.77,
+      "recommended_gp_m": 5.98,
+      "gp_lift_pct": 3.6
+    },
+    {
+      "tier": "Better",
+      "current_price": 12400,
+      "recommended_price": 13330,
+      "elasticity_at_current": -2.36,
+      "current_gp_m": 6.42,
+      "recommended_gp_m": 6.73,
+      "gp_lift_pct": 4.8
+    },
+    {
+      "tier": "Best",
+      "current_price": 15900,
+      "recommended_price": 17950,
+      "elasticity_at_current": -1.74,
+      "current_gp_m": 3.98,
+      "recommended_gp_m": 4.35,
+      "gp_lift_pct": 9.3
+    }
+  ],
+  "business_case": {
+    "npv_m": 12.22,
+    "payback_years": 2.7,
+    "tornado": [
+      [
+        "price",
+        -8.55,
+        32.98
+      ],
+      [
+        "unit_cost",
+        26.96,
+        -2.53
+      ],
+      [
+        "units_y1",
+        6.92,
+        17.51
+      ],
+      [
+        "upfront_capex",
+        14.62,
+        9.82
+      ],
+      [
+        "unit_growth",
+        9.93,
+        14.71
+      ],
+      [
+        "cannibalized_margin_per_unit",
+        14.22,
+        10.21
+      ]
+    ]
+  },
+  "health": {
+    "Green": 7,
+    "Red": 3,
+    "Amber": 2
+  }
+}

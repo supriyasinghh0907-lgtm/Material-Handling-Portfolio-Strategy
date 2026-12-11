@@ -1,0 +1,13 @@
+product,category,stage,rev_2026_m,rev_cagr_3y,gross_margin,market_size_m,market_growth,share,leader_share,nps,warranty_per_100,successor
+Electric Counterbalance 3-Wheel,Counterbalance,Maturity,210,0.03,0.27,1500,0.04,0.14,0.18,41,3.1,
+Electric Counterbalance 4-Wheel,Counterbalance,Maturity,265,0.05,0.29,2100,0.05,0.13,0.16,46,2.6,
+IC Engine Counterbalance (LPG),Counterbalance,Decline,120,-0.07,0.21,2600,-0.03,0.05,0.22,28,4.8,Electric Counterbalance 4-Wheel
+Narrow-Aisle Reach Truck,Warehouse,Maturity,310,0.06,0.32,1200,0.05,0.26,0.21,55,1.9,
+Order Picker,Warehouse,Maturity,185,0.04,0.3,900,0.04,0.21,0.24,38,3.4,
+Very Narrow Aisle Turret Truck,Warehouse,Maturity,95,0.02,0.34,400,0.03,0.24,0.2,52,2.0,
+Walkie Pallet Jack,Pallet,Maturity,140,0.01,0.19,1300,0.02,0.11,0.17,33,4.1,
+Rider Pallet Truck,Pallet,Maturity,160,0.04,0.25,1000,0.04,0.16,0.18,44,2.8,
+Lead-Acid Battery Packs,Energy,Decline,90,-0.05,0.17,1400,-0.04,0.06,0.2,25,5.2,Lithium-Ion Battery Packs
+Lithium-Ion Battery Packs,Energy,Growth,75,0.28,0.31,1100,0.17,0.07,0.15,58,1.4,
+Fleet Telematics Subscription,Software,Growth,38,0.31,0.62,650,0.14,0.06,0.12,49,0.6,
+Autonomous Pallet Mover (AMR),Automation,Introduction,22,0.55,0.18,900,0.22,0.02,0.14,36,6.3,

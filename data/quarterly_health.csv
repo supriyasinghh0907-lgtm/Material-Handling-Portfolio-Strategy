@@ -1,0 +1,97 @@
+product,quarter,revenue_m,share,nps,warranty_per_100
+Electric Counterbalance 3-Wheel,Q1-2025,49.85,0.1546,40.8,2.88
+Electric Counterbalance 3-Wheel,Q2-2025,49.77,0.15,41.0,3.44
+Electric Counterbalance 3-Wheel,Q3-2025,50.1,0.1488,41.4,3.19
+Electric Counterbalance 3-Wheel,Q4-2025,51.08,0.1461,41.0,3.27
+Electric Counterbalance 3-Wheel,Q1-2026,49.97,0.1451,39.5,2.78
+Electric Counterbalance 3-Wheel,Q2-2026,49.82,0.1435,40.0,3.17
+Electric Counterbalance 3-Wheel,Q3-2026,52.28,0.1416,39.0,2.97
+Electric Counterbalance 3-Wheel,Q4-2026,52.45,0.1402,39.8,2.98
+Electric Counterbalance 4-Wheel,Q1-2025,59.64,0.1424,46.8,2.4
+Electric Counterbalance 4-Wheel,Q2-2025,61.53,0.1438,45.5,2.57
+Electric Counterbalance 4-Wheel,Q3-2025,62.47,0.1401,45.0,2.62
+Electric Counterbalance 4-Wheel,Q4-2025,64.81,0.1349,46.7,2.63
+Electric Counterbalance 4-Wheel,Q1-2026,63.05,0.14,46.6,2.3
+Electric Counterbalance 4-Wheel,Q2-2026,64.75,0.1352,45.8,2.77
+Electric Counterbalance 4-Wheel,Q3-2026,65.36,0.1333,47.2,2.43
+Electric Counterbalance 4-Wheel,Q4-2026,66.52,0.1291,46.1,2.3
+IC Engine Counterbalance (LPG),Q1-2025,33.67,0.0636,37.1,5.09
+IC Engine Counterbalance (LPG),Q2-2025,32.56,0.0604,35.7,4.3
+IC Engine Counterbalance (LPG),Q3-2025,32.54,0.0598,35.0,4.97
+IC Engine Counterbalance (LPG),Q4-2025,32.05,0.0573,32.6,5.18
+IC Engine Counterbalance (LPG),Q1-2026,31.41,0.0554,31.9,4.77
+IC Engine Counterbalance (LPG),Q2-2026,30.99,0.0518,30.4,4.69
+IC Engine Counterbalance (LPG),Q3-2026,31.26,0.0533,29.2,4.97
+IC Engine Counterbalance (LPG),Q4-2026,29.8,0.0521,28.0,4.95
+Narrow-Aisle Reach Truck,Q1-2025,68.18,0.2467,53.6,1.39
+Narrow-Aisle Reach Truck,Q2-2025,70.58,0.2462,55.1,2.46
+Narrow-Aisle Reach Truck,Q3-2025,70.86,0.2488,55.2,2.02
+Narrow-Aisle Reach Truck,Q4-2025,72.86,0.2516,55.6,2.03
+Narrow-Aisle Reach Truck,Q1-2026,72.65,0.2538,55.0,1.64
+Narrow-Aisle Reach Truck,Q2-2026,75.67,0.2543,55.8,1.95
+Narrow-Aisle Reach Truck,Q3-2026,76.52,0.2568,54.9,1.4
+Narrow-Aisle Reach Truck,Q4-2026,75.75,0.2607,53.3,2.11
+Order Picker,Q1-2025,41.67,0.2255,47.8,3.59
+Order Picker,Q2-2025,43.72,0.2189,48.0,3.76
+Order Picker,Q3-2025,43.98,0.2195,45.4,3.16
+Order Picker,Q4-2025,45.45,0.2169,44.0,3.2
+Order Picker,Q1-2026,44.35,0.2134,43.5,3.36
+Order Picker,Q2-2026,46.23,0.214,40.4,3.32
+Order Picker,Q3-2026,45.29,0.212,39.2,3.33
+Order Picker,Q4-2026,44.97,0.2084,39.3,3.23
+Very Narrow Aisle Turret Truck,Q1-2025,22.46,0.2547,53.1,1.64
+Very Narrow Aisle Turret Truck,Q2-2025,22.96,0.2507,50.6,2.18
+Very Narrow Aisle Turret Truck,Q3-2025,23.16,0.2501,51.4,2.11
+Very Narrow Aisle Turret Truck,Q4-2025,23.03,0.2477,51.1,1.7
+Very Narrow Aisle Turret Truck,Q1-2026,24.02,0.245,52.2,1.99
+Very Narrow Aisle Turret Truck,Q2-2026,23.31,0.243,52.5,1.92
+Very Narrow Aisle Turret Truck,Q3-2026,23.56,0.242,52.9,2.17
+Very Narrow Aisle Turret Truck,Q4-2026,23.93,0.2389,50.9,2.24
+Walkie Pallet Jack,Q1-2025,35.06,0.1237,33.4,4.3
+Walkie Pallet Jack,Q2-2025,35.05,0.1238,32.6,4.48
+Walkie Pallet Jack,Q3-2025,33.71,0.1217,33.4,4.32
+Walkie Pallet Jack,Q4-2025,35.96,0.121,32.1,3.68
+Walkie Pallet Jack,Q1-2026,35.31,0.114,33.0,4.31
+Walkie Pallet Jack,Q2-2026,33.68,0.1098,33.2,4.11
+Walkie Pallet Jack,Q3-2026,34.74,0.1121,32.3,3.72
+Walkie Pallet Jack,Q4-2026,34.88,0.1081,31.7,4.23
+Rider Pallet Truck,Q1-2025,37.3,0.1748,43.2,2.64
+Rider Pallet Truck,Q2-2025,36.96,0.1702,44.2,2.6
+Rider Pallet Truck,Q3-2025,38.36,0.1707,45.6,2.45
+Rider Pallet Truck,Q4-2025,39.14,0.1678,44.0,2.44
+Rider Pallet Truck,Q1-2026,38.48,0.1675,43.9,2.82
+Rider Pallet Truck,Q2-2026,39.0,0.1663,44.0,2.25
+Rider Pallet Truck,Q3-2026,39.06,0.1581,41.4,2.67
+Rider Pallet Truck,Q4-2026,41.07,0.1601,43.1,2.56
+Lead-Acid Battery Packs,Q1-2025,25.17,0.0743,33.4,5.19
+Lead-Acid Battery Packs,Q2-2025,24.32,0.0736,32.6,5.25
+Lead-Acid Battery Packs,Q3-2025,23.49,0.071,30.5,5.47
+Lead-Acid Battery Packs,Q4-2025,23.08,0.0677,29.8,4.87
+Lead-Acid Battery Packs,Q1-2026,24.19,0.0689,28.2,5.39
+Lead-Acid Battery Packs,Q2-2026,23.26,0.0588,27.6,5.18
+Lead-Acid Battery Packs,Q3-2026,22.83,0.0598,26.0,5.16
+Lead-Acid Battery Packs,Q4-2026,23.03,0.0607,25.0,5.58
+Lithium-Ion Battery Packs,Q1-2025,12.04,0.0552,50.9,1.79
+Lithium-Ion Battery Packs,Q2-2025,13.2,0.0598,53.7,1.43
+Lithium-Ion Battery Packs,Q3-2025,13.83,0.0595,53.8,1.41
+Lithium-Ion Battery Packs,Q4-2025,15.09,0.0631,54.8,1.26
+Lithium-Ion Battery Packs,Q1-2026,15.38,0.0672,56.0,1.42
+Lithium-Ion Battery Packs,Q2-2026,16.46,0.0638,56.3,1.62
+Lithium-Ion Battery Packs,Q3-2026,17.49,0.0675,57.0,1.43
+Lithium-Ion Battery Packs,Q4-2026,18.15,0.0695,57.3,1.62
+Fleet Telematics Subscription,Q1-2025,5.83,0.0472,44.6,0.52
+Fleet Telematics Subscription,Q2-2025,6.26,0.0484,44.2,0.35
+Fleet Telematics Subscription,Q3-2025,6.84,0.054,44.8,0.55
+Fleet Telematics Subscription,Q4-2025,7.1,0.0526,44.8,0.32
+Fleet Telematics Subscription,Q1-2026,7.96,0.0522,47.5,0.98
+Fleet Telematics Subscription,Q2-2026,8.34,0.0571,49.0,0.55
+Fleet Telematics Subscription,Q3-2026,8.77,0.0553,48.2,0.97
+Fleet Telematics Subscription,Q4-2026,9.68,0.0581,48.3,0.47
+Autonomous Pallet Mover (AMR),Q1-2025,2.57,0.0056,25.7,6.37
+Autonomous Pallet Mover (AMR),Q2-2025,2.83,0.0079,27.2,6.28
+Autonomous Pallet Mover (AMR),Q3-2025,3.21,0.0137,29.0,6.31
+Autonomous Pallet Mover (AMR),Q4-2025,3.43,0.0128,28.4,5.95
+Autonomous Pallet Mover (AMR),Q1-2026,4.03,0.0154,31.4,5.87
+Autonomous Pallet Mover (AMR),Q2-2026,4.38,0.0146,33.5,6.86
+Autonomous Pallet Mover (AMR),Q3-2026,4.95,0.0164,33.6,6.29
+Autonomous Pallet Mover (AMR),Q4-2026,5.48,0.0177,36.1,6.01

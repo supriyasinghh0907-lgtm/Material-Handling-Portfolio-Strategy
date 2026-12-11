@@ -1,0 +1,4 @@
+tier,current_price,recommended_price,elasticity_at_current,current_gp_m,recommended_gp_m,gp_lift_pct
+Good,9800,10310,-3.03,5.77,5.98,3.6
+Better,12400,13330,-2.36,6.42,6.73,4.8
+Best,15900,17950,-1.74,3.98,4.35,9.3
